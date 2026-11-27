@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Burdé · Trattoria Napoletana · Torre del Greco</title>
+<meta name="description" content="La trattoria incasinata del centro storico di Torre del Greco: genovese, pasta e patate con la provola, parmigiana, musica e tamburelli sui tavoli. Prenota su WhatsApp.">
+<meta name="theme-color" content="#1a0f0d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Caveat+Brush&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --notte:#1a0f0d; --notte2:#2a1915;
+  --rosso:#c8241f; --rosso-d:#9e1814;
+  --giallo:#ffc93c; --blu:#1f4e9c;
+  --crema:#fbf1de; --crema2:#f3e2c2; --carta:#fffaf0;
+  --inchiostro:#24130f; --grigio:#6e5a50;
+  --r:20px;
+  --disp:"Shrikhand",Georgia,serif; --mano:"Caveat Brush",cursive; --sans:"DM Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{font-family:var(--sans);color:var(--inchiostro);background:var(--crema);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.02;letter-spacing:.005em}
+h2{font-size:clamp(2.2rem,5.2vw,4rem)}
+.mano{font-family:var(--mano);font-size:1.7rem;line-height:1.1;color:var(--rosso)}
+.eyebrow{display:inline-block;font-size:.76rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--blu)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.95rem 1.5rem;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:1rem;font-family:var(--sans);transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-rosso{background:var(--rosso);color:#fff;box-shadow:0 6px 0 var(--rosso-d)}
+.btn-rosso:hover{box-shadow:0 8px 0 var(--rosso-d)}
+.btn-giallo{background:var(--giallo);color:var(--inchiostro);box-shadow:0 6px 0 #c9971c}
+.btn-chiaro{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.45);backdrop-filter:blur(6px)}
+.btn-scuro{background:var(--notte);color:#fff}
+
+/* ribbon */
+.demo{background:var(--giallo);color:var(--inchiostro);text-align:center;font-size:.8rem;padding:.45rem 1rem;font-weight:500}
+.demo b{font-weight:700}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:50;transition:background .3s,box-shadow .3s}
+header.nav:not(.solid):not(.open){color:#fff}
+header.nav:not(.solid):not(.open) .burger span{background:#fff}
+header.nav.solid,header.nav.open{background:rgba(251,241,222,.94);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(36,19,15,.1)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+.logo .w{font-family:var(--disp);font-size:2rem;line-height:1;transform:rotate(-4deg);display:inline-block}
+.logo .w b{color:var(--rosso);font-weight:400}
+header.nav:not(.solid):not(.open) .logo .w b{color:var(--giallo)}
+.logo small{display:block;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;opacity:.75;line-height:1.3}
+.nav ul{display:flex;gap:1.7rem;list-style:none;font-weight:500;font-size:.95rem}
+.nav ul a{text-decoration:none;position:relative}
+.nav ul a::after{content:"";position:absolute;left:0;bottom:-4px;height:3px;width:0;background:var(--giallo);border-radius:3px;transition:width .3s}
+.nav ul a:hover::after{width:100%}
+.nav .btn{padding:.65rem 1.15rem;font-size:.92rem}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer}
+.burger span{display:block;width:24px;height:2px;background:var(--inchiostro);margin:5px auto;transition:.3s}
+@media (max-width:920px){
+  .nav ul,.nav .desk{display:none}
+  .burger{display:block}
+  .nav.open ul{display:flex;flex-direction:column;position:absolute;top:74px;left:0;right:0;background:var(--crema);padding:1.2rem 4vw 1.6rem;gap:1.1rem;font-size:1.15rem;box-shadow:0 20px 30px -20px rgba(0,0,0,.3)}
+}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 34px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;margin-top:-74px;padding-top:74px;background:var(--notte)}
+.hero .bg{position:absolute;inset:-4% 0 0;background:url(img/hero.webp) center 30%/cover;transform:scale(1.1);animation:zoom 16s ease-out forwards;will-change:transform}
+@keyframes zoom{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,15,13,.7) 0%,rgba(26,15,13,.2) 32%,rgba(26,15,13,.6) 62%,rgba(26,15,13,.96) 100%)}
+.luci{position:absolute;left:0;right:0;top:64px;height:120px;z-index:3;pointer-events:none}
+.luci svg{width:100%;height:100%;overflow:visible}
+.luci .filo{fill:none;stroke:rgba(255,255,255,.35);stroke-width:1.5}
+.luci circle{fill:var(--giallo);filter:drop-shadow(0 0 6px rgba(255,201,60,.95));animation:blink 2.4s ease-in-out infinite}
+.luci circle:nth-child(3n){fill:#ff6b4a;filter:drop-shadow(0 0 6px rgba(255,107,74,.9));animation-delay:.8s}
+.luci circle:nth-child(4n){fill:#9fd0ff;filter:drop-shadow(0 0 6px rgba(159,208,255,.9));animation-delay:1.5s}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.hero .wrap{position:relative;z-index:2;padding:0 0 clamp(2.4rem,6vh,4.5rem)}
+.hero .mano{color:var(--giallo);font-size:clamp(1.6rem,3.2vw,2.3rem);transform:rotate(-2deg);display:inline-block}
+.hero h1{font-size:clamp(3rem,9.6vw,7.6rem);margin:.35rem 0 1.1rem;text-shadow:0 6px 30px rgba(0,0,0,.4)}
+.hero h1 span{display:block}
+.hero h1 .l2{color:var(--giallo);padding-left:.6em}
+.hero h1 .l3{color:#ff7a5c;padding-left:1.2em}
+.hero p.lead{max-width:560px;font-size:clamp(1.02rem,1.6vw,1.2rem);opacity:.92}
+.hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.8rem 0 2rem}
+.badges{display:flex;flex-wrap:wrap;gap:.6rem}
+.badge{display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);padding:.5rem .9rem;border-radius:12px;font-size:.88rem}
+.badge b{font-size:1.15rem}
+.stars{color:var(--giallo);letter-spacing:1px}
+@media (max-width:700px){.luci{top:70px;height:70px}}
+
+/* marquee */
+.marquee{background:var(--giallo);overflow:hidden;white-space:nowrap;padding:1rem 0;transform:rotate(-1.2deg) scale(1.03);margin:-14px 0 0;position:relative;z-index:4;border-block:3px solid var(--notte)}
+.marquee .track{display:inline-flex;gap:2.2rem;animation:scroll 40s linear infinite;font-family:var(--disp);font-size:1.45rem;color:var(--notte)}
+.marquee span::after{content:"♪";margin-left:2.2rem;color:var(--rosso)}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+section{padding:clamp(4.5rem,10vw,8rem) 0}
+
+/* chi siamo + tamburello */
+.casino .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.casino h2{margin:.6rem 0 1.3rem}
+.casino h2 em{font-style:normal;color:var(--rosso)}
+.casino p{color:var(--grigio);font-size:1.07rem;margin-bottom:1rem}
+.regole{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem}
+.regola{background:var(--carta);border-radius:16px;padding:1.1rem;border:2px solid var(--notte);box-shadow:5px 5px 0 var(--notte);transition:transform .25s}
+.regola:hover{transform:translate(-2px,-2px) rotate(-1deg)}
+.regola b{font-family:var(--disp);font-size:1.25rem;display:block;margin-bottom:.2rem;font-weight:400}
+.regola span{font-size:.9rem;color:var(--grigio)}
+.regola:nth-child(1) b{color:var(--rosso)}.regola:nth-child(2) b{color:var(--blu)}.regola:nth-child(3) b{color:#b07a00}
+.tammorra{display:grid;place-items:center;text-align:center;gap:1rem}
+.tamb{position:relative;width:min(340px,76vw);aspect-ratio:1;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.tamb svg{width:100%;height:100%;overflow:visible;transition:transform .1s}
+.tamb.hit svg{animation:shake .45s cubic-bezier(.36,.07,.19,.97)}
+@keyframes shake{10%,90%{transform:rotate(-4deg) translateX(-2px)}20%,80%{transform:rotate(6deg) translateX(3px)}30%,50%,70%{transform:rotate(-9deg) translateX(-5px)}40%,60%{transform:rotate(9deg) translateX(5px)}}
+.tamb:focus-visible{outline:3px dashed var(--rosso);outline-offset:8px;border-radius:50%}
+.nota{position:absolute;font-family:var(--disp);color:var(--rosso);font-size:2rem;pointer-events:none;animation:nota 1.2s ease-out forwards}
+@keyframes nota{from{opacity:1;transform:translate(0,0) rotate(0)}to{opacity:0;transform:translate(var(--dx),-120px) rotate(var(--rt))}}
+.tammorra .mano{font-size:2rem}
+.contacolpi{font-size:.9rem;color:var(--grigio);min-height:1.4em}
+@media (max-width:900px){.casino .grid{grid-template-columns:1fr}.regole{grid-template-columns:1fr}.tammorra{order:-1}}
+
+/* show */
+.show{background:var(--notte);color:var(--crema);position:relative;overflow:hidden}
+.show::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,201,60,.14),transparent 45%),radial-gradient(circle at 10% 90%,rgba(200,36,31,.22),transparent 45%)}
+.show .grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.show .eyebrow{color:var(--giallo)}
+.show h2{margin:.5rem 0 1.2rem}
+.show h2 em{font-style:normal;color:var(--giallo)}
+.show p{opacity:.85;font-size:1.07rem;margin-bottom:1rem}
+.foto-show{position:relative;height:clamp(380px,48vw,540px)}
+.foto-show img{position:absolute;object-fit:cover;border-radius:var(--r);box-shadow:0 30px 60px -25px rgba(0,0,0,.8)}
+.foto-show .a{width:74%;height:76%;left:0;top:0;transform:rotate(-3deg)}
+.foto-show .b{width:56%;height:56%;right:0;bottom:0;transform:rotate(4deg);border:7px solid var(--crema)}
+.timbro{position:absolute;right:6%;top:2%;width:122px;height:122px;border-radius:50%;background:var(--rosso);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--mano);font-size:1.3rem;line-height:1.02;box-shadow:0 0 0 4px var(--notte),0 0 0 7px var(--rosso);animation:spin 22s linear infinite;z-index:2}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lista-show{list-style:none;display:grid;gap:.7rem;margin-top:1.4rem}
+.lista-show li{display:flex;gap:.8rem;align-items:flex-start}
+.lista-show li i{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(255,201,60,.15);display:grid;place-items:center;font-style:normal}
+@media (max-width:900px){.show .grid{grid-template-columns:1fr}}
+
+/* genovese */
+.genovese{background:var(--rosso);color:#fff;position:relative;overflow:hidden;text-align:center}
+.genovese::before{content:"";position:absolute;inset:0;opacity:.09;background-image:radial-gradient(#fff 2px,transparent 2.5px);background-size:26px 26px}
+.genovese .wrap{position:relative;max-width:900px}
+.genovese .mano{color:var(--giallo);font-size:2rem}
+.genovese h2{font-size:clamp(2.6rem,7vw,5.4rem);margin:.4rem 0 1.2rem}
+.genovese p{font-size:1.12rem;opacity:.92;max-width:640px;margin:0 auto 1.8rem}
+.cipolle{display:flex;justify-content:center;gap:.6rem;font-size:2rem;margin-bottom:1.2rem}
+.cipolle span{display:inline-block;animation:bob 2.6s ease-in-out infinite}
+.cipolle span:nth-child(2){animation-delay:.3s}.cipolle span:nth-child(3){animation-delay:.6s}
+@keyframes bob{50%{transform:translateY(-8px) rotate(8deg)}}
+
+/* menu */
+.menu .head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:2.2rem}
+.menu .head p{max-width:440px;color:var(--grigio)}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.tab{background:transparent;border:2px solid var(--notte);padding:.6rem 1.2rem;border-radius:999px;font:700 .95rem var(--sans);cursor:pointer;color:var(--notte);transition:.25s}
+.tab[aria-selected="true"]{background:var(--notte);color:var(--giallo)}
+.menu-body{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(2rem,5vw,4rem);align-items:start}
+.pannello{display:none}
+.pannello.on{display:block;animation:fade .45s}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.piatto{padding:1.15rem 0;border-bottom:2px dotted rgba(36,19,15,.25)}
+.piatto .r{display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.piatto h3{font-family:var(--sans);font-weight:700;font-size:1.22rem}
+.piatto .tag{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#fff;background:var(--rosso);padding:.2rem .55rem;border-radius:6px;white-space:nowrap}
+.piatto .tag.b{background:var(--blu)}
+.piatto p{color:var(--grigio);font-size:.96rem;margin-top:.2rem}
+.menu-foto{position:sticky;top:100px;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;background:var(--notte);box-shadow:10px 10px 0 var(--giallo)}
+.menu-foto img{width:100%;height:100%;object-fit:cover;transition:opacity .4s,transform .8s}
+.menu-foto img.out{opacity:0;transform:scale(1.05)}
+.menu-foto span{position:absolute;left:1rem;bottom:1rem;background:var(--crema);font-family:var(--mano);font-size:1.4rem;padding:.2rem .8rem;border-radius:999px;transform:rotate(-3deg)}
+.nota-menu{margin-top:2rem;font-size:.85rem;color:var(--grigio);background:var(--crema2);padding:.9rem 1.1rem;border-radius:12px;border-left:5px solid var(--blu)}
+@media (max-width:860px){.menu-body{grid-template-columns:1fr}.menu-foto{position:relative;top:0;aspect-ratio:16/10;order:-1}}
+
+/* recensioni */
+.recensioni{background:var(--carta)}
+.rec-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:clamp(2rem,6vw,5rem);align-items:start}
+.voti{display:grid;gap:.9rem;margin-top:2rem}
+.voto{display:flex;align-items:center;justify-content:space-between;background:var(--crema);border-radius:16px;padding:1.1rem 1.3rem;text-decoration:none;border:2px solid var(--notte);transition:transform .25s,box-shadow .25s}
+.voto:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 var(--notte)}
+.voto b{font-family:var(--disp);font-size:2.1rem;line-height:1;font-weight:400}
+.voto small{display:block;color:var(--grigio)}
+.temi{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.tema{background:var(--crema);border-radius:18px;padding:1.4rem}
+.tema .ico{font-size:1.7rem}
+.tema h3{font-family:var(--sans);font-weight:700;font-size:1.15rem;margin:.4rem 0 .3rem}
+.tema p{font-size:.94rem;color:var(--grigio)}
+.rec-nota{grid-column:1/-1;font-size:.82rem;color:var(--grigio)}
+@media (max-width:900px){.rec-grid{grid-template-columns:1fr}.temi{grid-template-columns:1fr}}
+
+/* feste */
+.feste{background:var(--blu);color:#fff;position:relative;overflow:hidden}
+.feste::before{content:"";position:absolute;inset:0;opacity:.12;background:
+ conic-gradient(from 45deg at 50% 50%,#fff 0 25%,transparent 0 50%,#fff 0 75%,transparent 0) 0 0/64px 64px}
+.feste .wrap{position:relative}
+.feste .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.feste .eyebrow{color:var(--giallo)}
+.feste h2{margin:.5rem 0 1rem}
+.feste p{opacity:.9;font-size:1.07rem}
+.occasioni{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.occ{display:flex;align-items:center;gap:.8rem;background:var(--crema);color:var(--inchiostro);border-radius:16px;padding:1rem 1.1rem;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-family:var(--sans);font-size:1rem;text-align:left;transition:transform .25s,box-shadow .25s}
+.occ:hover{transform:translateY(-3px) rotate(-1deg);box-shadow:0 8px 0 var(--giallo)}
+.occ i{font-style:normal;font-size:1.6rem}
+.occ small{display:block;font-weight:500;color:var(--grigio);font-size:.8rem}
+@media (max-width:900px){.feste .grid{grid-template-columns:1fr}}
+@media (max-width:480px){.occasioni{grid-template-columns:1fr}}
+
+/* orari */
+.orari .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem)}
+.tabella{margin-top:1.6rem;border-top:2px solid var(--notte)}
+.riga{display:flex;justify-content:space-between;gap:1rem;padding:.8rem .4rem;border-bottom:1px solid rgba(36,19,15,.18);font-size:1rem}
+.riga span:last-child{text-align:right}
+.riga.oggi{background:var(--giallo);font-weight:700;border-radius:8px}
+.riga.oggi .g::after{content:" · oggi"}
+.riga .chiuso{color:var(--rosso);font-weight:700}
+.stato{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.2rem;font-weight:700}
+.stato i{width:11px;height:11px;border-radius:50%;background:#999}
+.stato.aperto i{background:#2f9a46;box-shadow:0 0 0 5px rgba(47,154,70,.2);animation:blink 1.6s infinite}
+.dove{background:var(--notte);color:var(--crema);border-radius:26px;padding:clamp(1.6rem,4vw,2.6rem)}
+.mappa{height:220px;border-radius:16px;margin-bottom:1.6rem;position:relative;overflow:hidden;background:#3a2620}
+.mappa svg{position:absolute;inset:0;width:100%;height:100%}
+.mappa .pin{position:absolute;left:50%;top:46%;transform:translate(-50%,-100%);font-size:2.2rem;animation:bob 2s ease-in-out infinite}
+.mappa span{position:absolute;left:1rem;bottom:1rem;background:var(--giallo);color:var(--inchiostro);padding:.35rem .8rem;border-radius:999px;font-size:.85rem;font-weight:700}
+.dove h3{font-size:1.8rem;margin-bottom:.5rem}
+.dove p{opacity:.85}
+.dove .azioni{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.mini{font-size:.82rem;opacity:.7;margin-top:1rem}
+@media (max-width:900px){.orari .grid{grid-template-columns:1fr}}
+
+/* prenota */
+.prenota{background:var(--notte2);color:#fff;position:relative;overflow:hidden}
+.prenota::before{content:"";position:absolute;inset:0;background:url(img/brindisi.webp) center/cover;opacity:.18}
+.prenota .grid{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+.prenota .mano{color:var(--giallo);font-size:2.1rem}
+.prenota h2{margin-top:.3rem}
+.prenota p{opacity:.9;font-size:1.07rem;margin-top:1rem}
+form.card{background:var(--carta);color:var(--inchiostro);border-radius:24px;padding:clamp(1.4rem,4vw,2.4rem);box-shadow:10px 10px 0 var(--rosso);display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form .full{grid-column:1/-1}
+label{font-size:.82rem;font-weight:700;display:block;margin-bottom:.35rem}
+input,select,textarea{width:100%;padding:.85rem 1rem;border:2px solid rgba(36,19,15,.18);border-radius:12px;font:inherit;background:#fff;color:inherit}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rosso)}
+textarea{resize:vertical;min-height:80px}
+.err{color:var(--rosso);font-size:.88rem;font-weight:700;min-height:1.2em}
+.esito{display:none;background:#eef5ea;border:1px solid #b8d3ae;border-radius:14px;padding:1rem 1.1rem;font-size:.93rem}
+.esito.on{display:block}
+.esito a{margin-top:.7rem}
+@media (max-width:900px){.prenota .grid{grid-template-columns:1fr}}
+@media (max-width:520px){form.card{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:var(--notte);color:rgba(251,241,222,.8);padding:4rem 0 6rem;font-size:.92rem}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:var(--giallo);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.8rem}
+footer a{text-decoration:none}
+footer a:hover{color:var(--giallo)}
+footer .big{font-family:var(--disp);font-size:clamp(2.2rem,6vw,3.8rem);color:var(--crema);line-height:1;margin-bottom:1rem}
+footer .big em{font-style:normal;color:var(--giallo)}
+.social{display:flex;gap:.6rem;margin-top:1rem}
+.social a{width:42px;height:42px;border-radius:50%;border:1.5px solid rgba(251,241,222,.35);display:grid;place-items:center}
+.social a:hover{background:var(--giallo);color:var(--notte);border-color:var(--giallo)}
+.social svg{width:18px;height:18px}
+.legal{border-top:1px solid rgba(251,241,222,.15);margin-top:3rem;padding-top:1.4rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.8rem;opacity:.7}
+@media (max-width:800px){footer .grid{grid-template-columns:1fr}}
+@media (min-width:701px){footer{padding-bottom:2rem}}
+
+/* mobile cta */
+.mob{display:none}
+@media (max-width:700px){
+  .mob{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;position:fixed;left:.7rem;right:.7rem;bottom:.7rem;z-index:60;transform:translateY(140%);transition:transform .35s}
+  .mob.on{transform:none}
+  .mob .btn{justify-content:center;padding:.85rem}
+}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="demo"><b>Anteprima</b> · proposta di sito per Burdé Trattoria Napoletana · foto illustrative, contenuti da confermare</div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Burdé, inizio pagina">
+      <span class="w">Burd<b>é</b></span>
+      <span><small>Trattoria napoletana</small><small>Torre del Greco</small></span>
+    </a>
+    <ul id="menu-nav">
+      <li><a href="#burde">Il Burdé</a></li>
+      <li><a href="#piatti">I piatti</a></li>
+      <li><a href="#feste">Feste</a></li>
+      <li><a href="#orari">Orari e dove</a></li>
+    </ul>
+    <a class="btn btn-rosso desk" href="#prenota">Prenota un tavolo</a>
+    <button class="burger" id="burger" aria-label="Apri il menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-label="Benvenuti da Burdé">
+  <div class="bg" id="herobg"></div>
+  <div class="luci" aria-hidden="true"><svg id="luci" viewBox="0 0 1200 120" preserveAspectRatio="none"></svg></div>
+  <div class="wrap">
+    <div class="mano rv">'A trattoria incasinata d' 'o centro storico</div>
+    <h1 class="rv d1"><span>Se mangia.</span><span class="l2">Se canta.</span><span class="l3">Se balla.</span></h1>
+    <p class="lead rv d2">Genovese, pasta e patate con la provola, parmigiana e vino con le percoche. Poi parte la musica, arrivano i tamburelli sui tavoli e la cena diventa festa. In corso Avezzana, a Torre del Greco.</p>
+    <div class="cta rv d3">
+      <a class="btn btn-giallo" href="#prenota"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>Prenota un tavolo</a>
+      <a class="btn btn-chiaro" href="tel:+393762470346"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>376 247 0346</a>
+    </div>
+    <div class="badges rv d3">
+      <div class="badge"><span class="stars">★★★★★</span><b>4,7</b> su Google · 229 recensioni</div>
+      <div class="badge"><b>7.800</b> amici su Instagram</div>
+      <div class="badge">📍 Centro storico</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="track">
+  <span>Pasta alla genovese</span><span>Pasta e patate con la provola</span><span>Parmigiana</span><span>'O pere e 'o musso</span><span>Scarpariello</span><span>Baccalà fritto</span><span>Salsiccia e friarielli</span><span>Vino cu 'e percoche</span>
+</div></div>
+
+<section class="casino" id="burde">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow rv">Il Burdé</div>
+      <h2 class="rv d1">Il nome dice tutto:<br>qui si fa <em>casino.</em></h2>
+      <p class="rv d2">Burdé è una trattoria piccola, con pochi tavoli, in una stradina del centro storico di Torre del Greco. Si viene per la cucina napoletana di sempre, fatta con prodotti del territorio, e si resta per quello che succede dopo il primo.</p>
+      <p class="rv d2">Perché da noi, a un certo punto della serata, la sala si accende: musica, chitarra, tamburelli lasciati sui tavoli e il triccaballacche che passa di mano in mano. Se sai cantare in napoletano, preparati: qualcuno te lo chiederà.</p>
+      <div class="regole rv d3">
+        <div class="regola"><b>Se mangia</b><span>Ricette napoletane di casa, porzioni da trattoria vera.</span></div>
+        <div class="regola"><b>Se canta</b><span>Chitarra e canzoni, e il pubblico fa il coro.</span></div>
+        <div class="regola"><b>Se balla</b><span>Tamburelli sui tavoli: nessuno resta seduto.</span></div>
+      </div>
+    </div>
+    <div class="tammorra rv d1">
+      <button class="tamb" id="tamb" aria-label="Suona il tamburello">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <defs>
+            <radialGradient id="pelle" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#fff6e2"/><stop offset="1" stop-color="#ecd3a3"/></radialGradient>
+          </defs>
+          <circle cx="100" cy="100" r="92" fill="#c8241f"/>
+          <circle cx="100" cy="100" r="92" fill="none" stroke="#24130f" stroke-width="4"/>
+          <circle cx="100" cy="100" r="76" fill="url(#pelle)" stroke="#24130f" stroke-width="3"/>
+          <g id="sonagli"></g>
+          <text x="100" y="96" text-anchor="middle" font-family="Shrikhand,Georgia,serif" font-size="30" fill="#c8241f" transform="rotate(-6 100 100)">Burdé</text>
+          <text x="100" y="122" text-anchor="middle" font-family="Caveat Brush,cursive" font-size="17" fill="#1f4e9c">sunamme!</text>
+          <path d="M60 140 q40 22 80 0" fill="none" stroke="#ffc93c" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="mano">Suona 'o tamburiello</div>
+      <div class="contacolpi" id="colpi">Tocca il tamburello (con l'audio acceso)</div>
+    </div>
+  </div>
+</section>
+
+<section class="show" aria-labelledby="show-t">
+  <div class="wrap grid">
+    <div class="foto-show rv">
+      <img class="a" src="img/chitarra.webp" alt="Chitarra suonata a tavola (foto illustrativa)" loading="lazy">
+      <img class="b" src="img/brindisi.webp" alt="Brindisi con vino rosso (foto illustrativa)" loading="lazy">
+      <div class="timbro">musica<br>dal vivo</div>
+    </div>
+    <div>
+      <div class="eyebrow rv">La serata da Burdé</div>
+      <h2 id="show-t" class="rv d1">Vieni per cena,<br><em>esci cantando.</em></h2>
+      <p class="rv d2">Non è un locale dove si mangia in silenzio. È una tavolata di Napoli, con la sala che ti coinvolge e ti fa sentire parte della festa.</p>
+      <ul class="lista-show rv d2">
+        <li><i>🎸</i><span>Chitarra e canzoni napoletane tra un piatto e l'altro</span></li>
+        <li><i>🪘</i><span>Tamburelli e triccaballacche sui tavoli, da suonare tutti insieme</span></li>
+        <li><i>🍷</i><span>Il vino della casa con le percoche, come una volta</span></li>
+      </ul>
+      <a class="btn btn-giallo rv d3" href="#prenota" style="margin-top:1.8rem">Voglio esserci</a>
+    </div>
+  </div>
+</section>
+
+<section class="genovese" aria-labelledby="gen-t">
+  <div class="wrap">
+    <div class="cipolle" aria-hidden="true"><span>🧅</span><span>🍝</span><span>🧅</span></div>
+    <div class="mano rv">'O piatto che fa trasì 'a gente</div>
+    <h2 id="gen-t" class="rv d1">La Genovese di Burdé</h2>
+    <p class="rv d2">Cipolle cotte piano per ore, carne che si sfalda nel sugo. Tanti ospiti ci raccontano di essere entrati la prima volta solo per assaggiarla. Poi sono tornati.</p>
+    <a class="btn btn-giallo rv d3" href="#prenota">Prenota e assaggiala</a>
+  </div>
+</section>
+
+<section class="menu" id="piatti">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow rv">I piatti</div>
+        <h2 class="rv d1">Cucina napoletana,<br>senza scorciatoie.</h2>
+      </div>
+      <p class="rv d2">Ingredienti freschi e locali, ricette della tradizione. Qui trovi i piatti di cui parlano di più i nostri ospiti.</p>
+    </div>
+    <div class="tabs rv" role="tablist" aria-label="Categorie del menu">
+      <button class="tab" role="tab" aria-selected="true" data-p="p1" data-img="img/parmigiana.webp" data-cap="'a parmigiana">Antipasti</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p2" data-img="img/vongole.webp" data-cap="'e vongole">Primi</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p3" data-img="img/polpette.webp" data-cap="'e purpette">Secondi e contorni</button>
+      <button class="tab" role="tab" aria-selected="false" data-p="p4" data-img="img/brindisi.webp" data-cap="'o vino">Dolci e vino</button>
+    </div>
+    <div class="menu-body">
+      <div>
+        <div class="pannello on" id="p1" role="tabpanel">
+          <div class="piatto"><div class="r"><h3>Antipasto della casa</h3><span class="tag">Da dividere</span></div><p>Il giro della cucina napoletana, abbondante come si deve.</p></div>
+          <div class="piatto"><div class="r"><h3>Parmigiana di melanzane</h3><span class="tag b">Classico</span></div><p>Melanzane fritte, sugo, fiordilatte e basilico.</p></div>
+          <div class="piatto"><div class="r"><h3>'O pere e 'o musso</h3></div><p>Il bollito di strada napoletano, con sale e limone.</p></div>
+          <div class="piatto"><div class="r"><h3>Sciurilli di zucca</h3></div><p>Fiori di zucca in pastella, fritti al momento.</p></div>
+          <div class="piatto"><div class="r"><h3>Peperoni 'mbuttunati</h3></div><p>Peperoni ripieni al forno, ricetta di casa.</p></div>
+        </div>
+        <div class="pannello" id="p2" role="tabpanel">
+          <div class="piatto"><div class="r"><h3>Pasta alla genovese</h3><span class="tag">Il più richiesto</span></div><p>Cipolle cotte per ore e carne che si scioglie.</p></div>
+          <div class="piatto"><div class="r"><h3>Pasta e patate con la provola</h3><span class="tag b">Classico</span></div><p>Cremosa, filante, come la fanno a casa.</p></div>
+          <div class="piatto"><div class="r"><h3>Spaghetti allo scarpariello</h3></div><p>Pomodorini, formaggio e basilico.</p></div>
+          <div class="piatto"><div class="r"><h3>Spaghetti alle vongole</h3></div><p>Vongole veraci, aglio, olio e prezzemolo.</p></div>
+        </div>
+        <div class="pannello" id="p3" role="tabpanel">
+          <div class="piatto"><div class="r"><h3>Polpette al sugo</h3><span class="tag">Della nonna</span></div><p>Morbide, cotte piano nel ragù.</p></div>
+          <div class="piatto"><div class="r"><h3>Baccalà fritto</h3></div><p>Dorato fuori, morbido dentro.</p></div>
+          <div class="piatto"><div class="r"><h3>Salsiccia e friarielli</h3><span class="tag b">Classico</span></div><p>La coppia più napoletana che esista.</p></div>
+          <div class="piatto"><div class="r"><h3>Contorni di stagione</h3></div><p>Verdure del giorno, come le trova la cucina.</p></div>
+        </div>
+        <div class="pannello" id="p4" role="tabpanel">
+          <div class="piatto"><div class="r"><h3>Torta caprese</h3></div><p>Mandorle e cioccolato, il dolce di Capri.</p></div>
+          <div class="piatto"><div class="r"><h3>Dolci della casa</h3></div><p>Cambiano spesso: chiedi in sala.</p></div>
+          <div class="piatto"><div class="r"><h3>Vino con le percoche</h3><span class="tag">Da provare</span></div><p>Il vino della casa con le pesche, come si faceva una volta.</p></div>
+          <div class="piatto"><div class="r"><h3>Grappe e digestivi</h3></div><p>Per chiudere in bellezza, prima dell'ultima canzone.</p></div>
+        </div>
+        <div class="nota-menu rv">Anteprima: i piatti sono quelli citati dal locale e dagli ospiti. Il menu completo con prezzi e allergeni lo inserisce il titolare.</div>
+      </div>
+      <figure class="menu-foto rv d1"><img id="menuimg" src="img/parmigiana.webp" alt="Piatto del menu (foto illustrativa)"><span id="menucap">'a parmigiana</span></figure>
+    </div>
+  </div>
+</section>
+
+<section class="recensioni" id="recensioni">
+  <div class="wrap rec-grid">
+    <div>
+      <div class="eyebrow rv">Dicono di noi</div>
+      <h2 class="rv d1">Chi viene<br>una volta, torna.</h2>
+      <div class="voti">
+        <a class="voto rv d1" href="https://www.google.com/maps/search/?api=1&query=Burd%C3%A9%20Trattoria%20Napoletana%20Corso%20Avezzana%2013%20Torre%20del%20Greco" target="_blank" rel="noopener"><div><b>4,7</b><small>Google · 229 recensioni</small></div><span class="stars">★★★★★</span></a>
+        <a class="voto rv d2" href="https://www.instagram.com/burde_trattoria/" target="_blank" rel="noopener"><div><b>7.800</b><small>follower su Instagram</small></div><span>📸</span></a>
+        <a class="voto rv d3" href="https://www.facebook.com/p/Burde-Trattoria-Napoletana-61559683743260/" target="_blank" rel="noopener"><div><b>20K</b><small>follower su Facebook</small></div><span>👍</span></a>
+      </div>
+    </div>
+    <div class="temi">
+      <div class="tema rv"><div class="ico">🍝</div><h3>Napoli vera nel piatto</h3><p>Antipasti, primi e secondi curati, con il sapore della tradizione. Anche i turisti stranieri la chiamano la migliore cucina della zona.</p></div>
+      <div class="tema rv d1"><div class="ico">🎶</div><h3>Un'atmosfera unica</h3><p>Chitarra, canzoni e una sala che coinvolge tutti. Tanti ci scrivono che la serata da Burdé è stata il ricordo più bello del viaggio.</p></div>
+      <div class="tema rv d2"><div class="ico">😊</div><h3>Personale gentilissimo</h3><p>Accoglienza calorosa dal primo minuto, e prezzi nella media.</p></div>
+      <div class="tema rv d3"><div class="ico">📅</div><h3>Meglio prenotare</h3><p>Il locale è piccolo e caratteristico: nel fine settimana i tavoli finiscono presto.</p></div>
+      <p class="rec-nota">Sintesi delle recensioni pubbliche. Le recensioni complete si possono mostrare con il widget ufficiale di Google.</p>
+    </div>
+  </div>
+</section>
+
+<section class="feste" id="feste">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow rv">Feste e tavolate</div>
+      <h2 class="rv d1">Hai qualcosa<br>da festeggiare?</h2>
+      <p class="rv d2">Compleanni, cresime, lauree, addii al celibato o la cena di fine anno con i colleghi: da Burdé la festa è già compresa. Scegli l'occasione e scrivici su WhatsApp, ti prepariamo una proposta su misura.</p>
+    </div>
+    <div class="occasioni rv d1">
+      <button class="occ" data-occ="un compleanno"><i>🎂</i><span>Compleanno<small>con torta e canzone</small></span></button>
+      <button class="occ" data-occ="una cresima o comunione"><i>🕊️</i><span>Cresima e comunione<small>pranzo in famiglia</small></span></button>
+      <button class="occ" data-occ="una laurea"><i>🎓</i><span>Laurea<small>dottò, si festeggia</small></span></button>
+      <button class="occ" data-occ="una cena aziendale"><i>💼</i><span>Cena aziendale<small>squadra e tamburelli</small></span></button>
+      <button class="occ" data-occ="un addio al celibato o nubilato"><i>🥂</i><span>Addio al celibato<small>o al nubilato</small></span></button>
+      <button class="occ" data-occ="una tavolata tra amici"><i>🍽️</i><span>Tavolata tra amici<small>più siete, meglio è</small></span></button>
+    </div>
+  </div>
+</section>
+
+<section class="orari" id="orari">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow rv">Orari</div>
+      <h2 class="rv d1">Quando trovarci.</h2>
+      <div class="stato rv" id="stato"><i></i><span>…</span></div>
+      <div class="tabella rv d1" id="tabella"></div>
+      <p class="mini" style="opacity:1;color:var(--grigio)">Aperti a pranzo e a cena. Mercoledì chiusi, domenica solo a pranzo. Orari da confermare.</p>
+    </div>
+    <div class="dove rv d1">
+      <div class="mappa" aria-hidden="true">
+        <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice"><g stroke="rgba(251,241,222,.16)" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-20 150 C80 120 160 140 220 100 S360 40 430 60"/><path d="M200 -20 C190 60 210 120 200 240"/><path d="M-20 60 L420 90"/></g><g stroke="rgba(251,241,222,.08)" stroke-width="5" fill="none"><path d="M60 -10 L90 230"/><path d="M320 -10 L300 230"/><path d="M-10 200 L410 170"/></g><path d="M0 220 L0 190 Q100 175 200 195 T400 185 L400 220Z" fill="rgba(31,78,156,.55)"/></svg>
+        <div class="pin">📍</div>
+        <span>Corso Avezzana 13</span>
+      </div>
+      <h3>Dove siamo</h3>
+      <p>Corso Avezzana 11–13, 80059 Torre del Greco (NA)<br>Nel centro storico, a pochi passi dal mare.</p>
+      <p style="margin-top:.6rem">Cellulare e WhatsApp: <a href="tel:+393762470346">376 247 0346</a><br>Fisso: <a href="tel:+390812354517">081 235 4517</a></p>
+      <div class="azioni">
+        <a class="btn btn-giallo" href="https://www.google.com/maps/dir/?api=1&destination=Corso%20Avezzana%2013%2C%2080059%20Torre%20del%20Greco%20NA" target="_blank" rel="noopener">Indicazioni</a>
+        <a class="btn btn-chiaro" href="tel:+393762470346">Chiama</a>
+        <a class="btn btn-chiaro" href="https://wa.me/393762470346" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="prenota" id="prenota">
+  <div class="wrap grid">
+    <div>
+      <div class="mano rv">Ve tenimmo 'o posto.</div>
+      <h2 class="rv d1">Prenota il tuo tavolo.</h2>
+      <p class="rv d2">Compila la richiesta: si apre WhatsApp con il messaggio già scritto. Ti rispondiamo noi per confermare il tavolo.</p>
+      <p class="rv d2" style="font-size:.95rem;opacity:.8">Preferisci chiamare? 376 247 0346 · 081 235 4517</p>
+    </div>
+    <form class="card rv d1" id="form" novalidate>
+      <div class="full"><label for="nome">Nome e cognome</label><input id="nome" autocomplete="name" required></div>
+      <div><label for="data">Giorno</label><input type="date" id="data" required></div>
+      <div><label for="ora">Orario</label><select id="ora" required><option value="">Scegli prima il giorno</option></select></div>
+      <div><label for="pers">Persone</label><select id="pers"></select></div>
+      <div><label for="tel">Telefono</label><input id="tel" type="tel" autocomplete="tel" inputmode="tel"></div>
+      <div class="full"><label for="note">Note (allergie, seggiolone, festa, occasione…)</label><textarea id="note"></textarea></div>
+      <div class="full err" id="err" role="alert"></div>
+      <div class="full"><button class="btn btn-rosso" type="submit" style="width:100%;justify-content:center">Invia la richiesta su WhatsApp</button></div>
+      <div class="full esito" id="esito" role="status">
+        <b>Messaggio pronto.</b> Apri WhatsApp e premi invia: la prenotazione è confermata solo quando ti rispondiamo.<br>
+        <a class="btn btn-scuro" id="walink" href="#" target="_blank" rel="noopener">Apri WhatsApp</a>
+      </div>
+      <p class="full" style="font-size:.78rem;color:var(--grigio)">I dati servono solo a gestire la prenotazione.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <div class="big">Ce vedimmo<br><em>a tavola.</em></div>
+        <p>Burdé · Trattoria napoletana incasinata</p>
+        <div class="social">
+          <a href="https://www.instagram.com/burde_trattoria/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+          <a href="https://www.facebook.com/p/Burde-Trattoria-Napoletana-61559683743260/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3c-2.8 0-4 1.8-4 4.3V10H7v4h3v8h4v-8h3l1-4h-4V8.6c0-.4.3-.6.6-.6z"/></svg></a>
+          <a href="https://wa.me/393762470346" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Contatti</h4>
+        <p>Corso Avezzana 11–13<br>80059 Torre del Greco (NA)<br><a href="tel:+393762470346">376 247 0346</a><br><a href="tel:+390812354517">081 235 4517</a></p>
+      </div>
+      <div>
+        <h4>Orari</h4>
+        <p>Lun, Mar, Gio, Ven, Sab<br>pranzo e cena<br>Domenica solo pranzo<br>Mercoledì chiuso</p>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 Burdé Trattoria Napoletana · P.IVA [da inserire]</span><span>Privacy · Cookie</span></div>
+  </div>
+</footer>
+
+<div class="mob" id="mob">
+  <a class="btn btn-scuro" href="tel:+393762470346">Chiama</a>
+  <a class="btn btn-rosso" href="#prenota">Prenota</a>
+</div>
+
+<script>
+(function(){
+  var WA='393762470346';
+  // 0=domenica · [hInizio,mInizio,hFine,mFine]
+  var ORARI={0:[[12,0,16,30]],1:[[12,0,14,30],[20,0,23,0]],2:[[12,0,14,30],[20,0,23,0]],3:[],4:[[12,0,14,30],[20,0,23,0]],5:[[12,0,14,30],[20,0,23,30]],6:[[12,0,14,30],[20,0,24,0]]};
+  var GIORNI=['Domenica','Lunedì','Martedì','Mercoledì','Giovedì','Venerdì','Sabato'];
+  var p2=function(n){return (n<10?'0':'')+n};
+  var fmt=function(s){return s.map(function(f){return p2(f[0])+':'+p2(f[1])+'–'+(f[2]===24?'24':p2(f[2]))+':'+p2(f[3])}).join(' · ')};
+
+  // nav + parallax + mobile cta
+  var nav=document.getElementById('nav'),mob=document.getElementById('mob'),bg=document.getElementById('herobg');
+  var onScroll=function(){var y=scrollY;nav.classList.toggle('solid',y>40);mob.classList.toggle('on',y>innerHeight*.7);
+    if(bg&&y<innerHeight)bg.style.translate='0 '+(y*.25)+'px';};
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  var burger=document.getElementById('burger');
+  burger.onclick=function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+  document.querySelectorAll('#menu-nav a').forEach(function(a){a.onclick=function(){nav.classList.remove('open');burger.setAttribute('aria-expanded',false)}});
+
+  // luminarie
+  var L=document.getElementById('luci'),ns='http://www.w3.org/2000/svg',html='';
+  [[0,10,600,95,1200,10],[0,40,600,115,1200,40]].forEach(function(c,k){
+    html+='<path class="filo" d="M'+c[0]+' '+c[1]+' Q'+c[2]+' '+c[3]*2+' '+c[4]+' '+c[5]+'"/>';
+  });
+  L.innerHTML=html;
+  [[0,10,600,190,1200,10],[0,40,600,230,1200,40]].forEach(function(c,k){
+    for(var i=1;i<24;i++){var t=i/24,x=(1-t)*(1-t)*c[0]+2*(1-t)*t*c[2]+t*t*c[4],y=(1-t)*(1-t)*c[1]+2*(1-t)*t*c[3]+t*t*c[5];
+      var ci=document.createElementNS(ns,'circle');ci.setAttribute('cx',x);ci.setAttribute('cy',y+5);ci.setAttribute('r',k?3.2:4);ci.style.animationDelay=(Math.random()*2.4).toFixed(2)+'s';L.appendChild(ci)}
+  });
+
+  // marquee
+  var tr=document.getElementById('track');tr.innerHTML+=tr.innerHTML;
+
+  // reveal
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+
+  // tamburello: sonagli + suono
+  var g=document.getElementById('sonagli'),s='';
+  for(var i=0;i<6;i++){var a=i*Math.PI/3+Math.PI/6,x=100+84*Math.cos(a),y=100+84*Math.sin(a);
+    s+='<g><rect x="'+(x-11)+'" y="'+(y-7)+'" width="22" height="14" rx="3" fill="#24130f" transform="rotate('+(a*180/Math.PI+90)+' '+x+' '+y+')"/><circle cx="'+(x-4)+'" cy="'+y+'" r="5.5" fill="#ffc93c" stroke="#8a6a10"/><circle cx="'+(x+4)+'" cy="'+y+'" r="5.5" fill="#ffd968" stroke="#8a6a10"/></g>'}
+  g.innerHTML=s;
+  var tamb=document.getElementById('tamb'),colpi=0,ctx=null,el=document.getElementById('colpi');
+  var FRASI=['Bravo! 🎶','Jamme jà!','Mo sì che è festa','Chiù forte!','Sei pronto per Burdé','Tutti a ballà!'];
+  function jingle(){
+    try{ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();}catch(e){return}
+    var t=ctx.currentTime,len=.35,buf=ctx.createBuffer(1,ctx.sampleRate*len,ctx.sampleRate),d=buf.getChannelData(0);
+    for(var i=0;i<d.length;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/d.length,3);
+    [0,.03,.07,.1].forEach(function(off,k){var src=ctx.createBufferSource();src.buffer=buf;var bp=ctx.createBiquadFilter();bp.type='bandpass';bp.frequency.value=6500+k*900;bp.Q.value=6;
+      var gn=ctx.createGain();gn.gain.setValueAtTime(.55,t+off);gn.gain.exponentialRampToValueAtTime(.001,t+off+len);src.connect(bp);bp.connect(gn);gn.connect(ctx.destination);src.start(t+off)});
+    var o=ctx.createOscillator(),og=ctx.createGain();o.frequency.setValueAtTime(160,t);o.frequency.exponentialRampToValueAtTime(70,t+.15);
+    og.gain.setValueAtTime(.5,t);og.gain.exponentialRampToValueAtTime(.001,t+.2);o.connect(og);og.connect(ctx.destination);o.start(t);o.stop(t+.22);
+  }
+  tamb.addEventListener('click',function(){
+    jingle();tamb.classList.remove('hit');void tamb.offsetWidth;tamb.classList.add('hit');
+    colpi++;el.textContent=FRASI[Math.min(Math.floor(colpi/3),FRASI.length-1)]+' · '+colpi+(colpi===1?' colpo':' colpi');
+    var n=document.createElement('span');n.className='nota';n.textContent=['♪','♫','♬'][colpi%3];
+    n.style.left=(35+Math.random()*30)+'%';n.style.top='30%';n.style.setProperty('--dx',(Math.random()*120-60)+'px');n.style.setProperty('--rt',(Math.random()*60-30)+'deg');
+    tamb.appendChild(n);setTimeout(function(){n.remove()},1200);
+  });
+
+  // tabs menu + foto
+  var tabs=document.querySelectorAll('.tab'),mimg=document.getElementById('menuimg'),mcap=document.getElementById('menucap');
+  tabs.forEach(function(b){b.onclick=function(){tabs.forEach(function(x){x.setAttribute('aria-selected','false')});b.setAttribute('aria-selected','true');
+    document.querySelectorAll('.pannello').forEach(function(p){p.classList.toggle('on',p.id===b.dataset.p)});
+    mimg.classList.add('out');setTimeout(function(){mimg.src=b.dataset.img;mcap.textContent=b.dataset.cap;mimg.classList.remove('out')},300)}});
+
+  // feste -> whatsapp
+  document.querySelectorAll('.occ').forEach(function(b){b.onclick=function(){
+    var txt='Ciao Burdé! Vorrei organizzare '+b.dataset.occ+' da voi.\n\nGiorno indicativo: \nNumero di persone: \n\nMi mandate una proposta? Grazie!';
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(txt),'_blank','noopener')}});
+
+  // orari
+  var now=new Date(),oggi=now.getDay(),tab=document.getElementById('tabella');
+  [1,2,3,4,5,6,0].forEach(function(gg){var r=document.createElement('div');r.className='riga'+(gg===oggi?' oggi':'');
+    r.innerHTML='<span class="g">'+GIORNI[gg]+'</span>'+(ORARI[gg].length?'<span>'+fmt(ORARI[gg])+'</span>':'<span class="chiuso">Chiuso</span>');tab.appendChild(r)});
+  var min=now.getHours()*60+now.getMinutes();
+  var aperto=ORARI[oggi].some(function(f){return min>=f[0]*60+f[1]&&min<f[2]*60+f[3]});
+  var prossimo=ORARI[oggi].filter(function(f){return f[0]*60+f[1]>min})[0];
+  var st=document.getElementById('stato');st.classList.toggle('aperto',aperto);
+  st.querySelector('span').textContent=aperto?'Aperto adesso':(!ORARI[oggi].length?'Oggi chiuso · riapriamo giovedì a pranzo':(prossimo?'Ora chiuso · riapriamo alle '+p2(prossimo[0])+':'+p2(prossimo[1]):'Ora chiuso · ci vediamo domani'));
+
+  // prenotazione
+  var data=document.getElementById('data'),ora=document.getElementById('ora'),pers=document.getElementById('pers');
+  for(var i=1;i<=20;i++){var o=document.createElement('option');o.value=i;o.textContent=i+(i===1?' persona':' persone');if(i===2)o.selected=true;pers.appendChild(o)}
+  var o2=document.createElement('option');o2.value='più di 20';o2.textContent='Più di 20 (festa)';pers.appendChild(o2);
+  var loc=new Date(now.getTime()-now.getTimezoneOffset()*60000);data.min=loc.toISOString().slice(0,10);
+  data.onchange=function(){ora.innerHTML='';
+    if(!data.value){ora.innerHTML='<option value="">Scegli prima il giorno</option>';return}
+    var d=new Date(data.value+'T12:00'),sl=ORARI[d.getDay()];
+    if(!sl.length){ora.innerHTML='<option value="">Il mercoledì siamo chiusi</option>';return}
+    var first=document.createElement('option');first.value='';first.textContent='Scegli l\'orario';ora.appendChild(first);
+    sl.forEach(function(f){var lab=f[0]<17?'Pranzo':'Cena',og=document.createElement('optgroup');og.label=lab;
+      for(var m=f[0]*60+f[1];m<=f[2]*60+f[3]-90;m+=30){var x=document.createElement('option');x.textContent=x.value=p2(Math.floor(m/60))+':'+p2(m%60);og.appendChild(x)}ora.appendChild(og)})};
+  document.getElementById('form').onsubmit=function(e){e.preventDefault();var err=document.getElementById('err');err.textContent='';
+    var nome=document.getElementById('nome').value.trim();
+    if(!nome){err.textContent='Scrivi il tuo nome.';return}
+    if(!data.value){err.textContent='Scegli il giorno.';return}
+    if(!ora.value){err.textContent=new Date(data.value+'T12:00').getDay()===3?'Il mercoledì siamo chiusi: scegli un altro giorno.':'Scegli l\'orario.';return}
+    var d=new Date(data.value+'T12:00'),gg=GIORNI[d.getDay()]+' '+d.toLocaleDateString('it-IT',{day:'numeric',month:'long'});
+    var tel=document.getElementById('tel').value.trim(),note=document.getElementById('note').value.trim();
+    var txt='Ciao Burdé! Vorrei prenotare un tavolo.\n\nNome: '+nome+'\nGiorno: '+gg+'\nOrario: '+ora.value+'\nPersone: '+pers.value+(tel?'\nTelefono: '+tel:'')+(note?'\nNote: '+note:'')+'\n\nAttendo la vostra conferma, grazie!';
+    var link=document.getElementById('walink');link.href='https://wa.me/'+WA+'?text='+encodeURIComponent(txt);
+    document.getElementById('esito').classList.add('on');link.focus()};
+})();
+</script>
+</body>
+</html>
