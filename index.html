@@ -6,17 +6,17 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Burdé · Trattoria Napoletana · Torre del Greco</title>
 <meta name="description" content="La trattoria incasinata del centro storico di Torre del Greco: genovese, pasta e patate con la provola, parmigiana, musica e tamburelli sui tavoli. Prenota su WhatsApp.">
-<meta name="theme-color" content="#1a0f0d">
+<meta name="theme-color" content="#5b7e2d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Caveat+Brush&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --notte:#1a0f0d; --notte2:#2a1915;
-  --rosso:#c8241f; --rosso-d:#9e1814;
-  --giallo:#ffc93c; --blu:#1f4e9c;
-  --crema:#fbf1de; --crema2:#f3e2c2; --carta:#fffaf0;
-  --inchiostro:#24130f; --grigio:#6e5a50;
+  --notte:#121410; --notte2:#1c2416;
+  --rosso:#5b7e2d; --rosso-d:#3f5a1d;
+  --giallo:#eef5dc; --blu:#3f5a1d;
+  --crema:#f5f7ee; --crema2:#e4ecd2; --carta:#fbfcf7;
+  --inchiostro:#151a10; --grigio:#5a6150;
   --r:20px;
   --disp:"Shrikhand",Georgia,serif; --mano:"Caveat Brush",cursive; --sans:"DM Sans",system-ui,sans-serif;
 }
@@ -35,7 +35,7 @@ h2{font-size:clamp(2.2rem,5.2vw,4rem)}
 .btn svg{width:18px;height:18px;flex:none}
 .btn-rosso{background:var(--rosso);color:#fff;box-shadow:0 6px 0 var(--rosso-d)}
 .btn-rosso:hover{box-shadow:0 8px 0 var(--rosso-d)}
-.btn-giallo{background:var(--giallo);color:var(--inchiostro);box-shadow:0 6px 0 #c9971c}
+.btn-giallo{background:var(--giallo);color:var(--inchiostro);box-shadow:0 6px 0 #9fb87a}
 .btn-chiaro{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.45);backdrop-filter:blur(6px)}
 .btn-scuro{background:var(--notte);color:#fff}
 
@@ -71,32 +71,32 @@ header.nav:not(.solid):not(.open) .logo .w b{color:var(--giallo)}
 .hero{position:relative;min-height:calc(100svh - 34px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;margin-top:-74px;padding-top:74px;background:var(--notte)}
 .hero .bg{position:absolute;inset:-4% 0 0;background:url(img/hero.webp) center 30%/cover;transform:scale(1.1);animation:zoom 16s ease-out forwards;will-change:transform}
 @keyframes zoom{to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,15,13,.7) 0%,rgba(26,15,13,.2) 32%,rgba(26,15,13,.6) 62%,rgba(26,15,13,.96) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,18,10,.7) 0%,rgba(14,18,10,.2) 32%,rgba(14,18,10,.6) 62%,rgba(14,18,10,.96) 100%)}
 .luci{position:absolute;left:0;right:0;top:64px;height:120px;z-index:3;pointer-events:none}
 .luci svg{width:100%;height:100%;overflow:visible}
 .luci .filo{fill:none;stroke:rgba(255,255,255,.35);stroke-width:1.5}
-.luci circle{fill:var(--giallo);filter:drop-shadow(0 0 6px rgba(255,201,60,.95));animation:blink 2.4s ease-in-out infinite}
-.luci circle:nth-child(3n){fill:#ff6b4a;filter:drop-shadow(0 0 6px rgba(255,107,74,.9));animation-delay:.8s}
-.luci circle:nth-child(4n){fill:#9fd0ff;filter:drop-shadow(0 0 6px rgba(159,208,255,.9));animation-delay:1.5s}
+.luci circle{fill:var(--giallo);filter:drop-shadow(0 0 6px rgba(238,245,220,.95));animation:blink 2.4s ease-in-out infinite}
+.luci circle:nth-child(3n){fill:#c9e39a;filter:drop-shadow(0 0 6px rgba(201,227,154,.9));animation-delay:.8s}
+.luci circle:nth-child(4n){fill:#ffffff;filter:drop-shadow(0 0 6px rgba(255,255,255,.9));animation-delay:1.5s}
 @keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
 .hero .wrap{position:relative;z-index:2;padding:0 0 clamp(2.4rem,6vh,4.5rem)}
-.hero .mano{color:var(--giallo);font-size:clamp(1.6rem,3.2vw,2.3rem);transform:rotate(-2deg);display:inline-block}
+.hero .mano{color:#cfe3a8;font-size:clamp(1.6rem,3.2vw,2.3rem);transform:rotate(-2deg);display:inline-block}
 .hero h1{font-size:clamp(3rem,9.6vw,7.6rem);margin:.35rem 0 1.1rem;text-shadow:0 6px 30px rgba(0,0,0,.4)}
 .hero h1 span{display:block}
-.hero h1 .l2{color:var(--giallo);padding-left:.6em}
-.hero h1 .l3{color:#ff7a5c;padding-left:1.2em}
+.hero h1 .l2{color:#d4e8ad;padding-left:.6em}
+.hero h1 .l3{color:#a9cf6e;padding-left:1.2em}
 .hero p.lead{max-width:560px;font-size:clamp(1.02rem,1.6vw,1.2rem);opacity:.92}
 .hero .cta{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.8rem 0 2rem}
 .badges{display:flex;flex-wrap:wrap;gap:.6rem}
 .badge{display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);padding:.5rem .9rem;border-radius:12px;font-size:.88rem}
 .badge b{font-size:1.15rem}
-.stars{color:var(--giallo);letter-spacing:1px}
+.stars{color:#f5c542;letter-spacing:1px}
 @media (max-width:700px){.luci{top:70px;height:70px}}
 
 /* marquee */
-.marquee{background:var(--giallo);overflow:hidden;white-space:nowrap;padding:1rem 0;transform:rotate(-1.2deg) scale(1.03);margin:-14px 0 0;position:relative;z-index:4;border-block:3px solid var(--notte)}
-.marquee .track{display:inline-flex;gap:2.2rem;animation:scroll 40s linear infinite;font-family:var(--disp);font-size:1.45rem;color:var(--notte)}
-.marquee span::after{content:"♪";margin-left:2.2rem;color:var(--rosso)}
+.marquee{background:var(--rosso);overflow:hidden;white-space:nowrap;padding:1rem 0;transform:rotate(-1.2deg) scale(1.03);margin:-14px 0 0;position:relative;z-index:4;border-block:3px solid var(--notte)}
+.marquee .track{display:inline-flex;gap:2.2rem;animation:scroll 40s linear infinite;font-family:var(--disp);font-size:1.45rem;color:#fff}
+.marquee span::after{content:"♪";margin-left:2.2rem;color:#cfe3a8}
 @keyframes scroll{to{transform:translateX(-50%)}}
 
 section{padding:clamp(4.5rem,10vw,8rem) 0}
@@ -111,7 +111,7 @@ section{padding:clamp(4.5rem,10vw,8rem) 0}
 .regola:hover{transform:translate(-2px,-2px) rotate(-1deg)}
 .regola b{font-family:var(--disp);font-size:1.25rem;display:block;margin-bottom:.2rem;font-weight:400}
 .regola span{font-size:.9rem;color:var(--grigio)}
-.regola:nth-child(1) b{color:var(--rosso)}.regola:nth-child(2) b{color:var(--blu)}.regola:nth-child(3) b{color:#b07a00}
+.regola:nth-child(1) b{color:var(--rosso)}.regola:nth-child(2) b{color:var(--blu)}.regola:nth-child(3) b{color:#7a9a3e}
 .tammorra{display:grid;place-items:center;text-align:center;gap:1rem}
 .tamb{position:relative;width:min(340px,76vw);aspect-ratio:1;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .tamb svg{width:100%;height:100%;overflow:visible;transition:transform .1s}
@@ -126,7 +126,7 @@ section{padding:clamp(4.5rem,10vw,8rem) 0}
 
 /* show */
 .show{background:var(--notte);color:var(--crema);position:relative;overflow:hidden}
-.show::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(255,201,60,.14),transparent 45%),radial-gradient(circle at 10% 90%,rgba(200,36,31,.22),transparent 45%)}
+.show::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(169,207,110,.16),transparent 45%),radial-gradient(circle at 10% 90%,rgba(91,126,45,.32),transparent 45%)}
 .show .grid{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center}
 .show .eyebrow{color:var(--giallo)}
 .show h2{margin:.5rem 0 1.2rem}
@@ -140,7 +140,7 @@ section{padding:clamp(4.5rem,10vw,8rem) 0}
 @keyframes spin{to{transform:rotate(360deg)}}
 .lista-show{list-style:none;display:grid;gap:.7rem;margin-top:1.4rem}
 .lista-show li{display:flex;gap:.8rem;align-items:flex-start}
-.lista-show li i{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(255,201,60,.15);display:grid;place-items:center;font-style:normal}
+.lista-show li i{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(169,207,110,.18);display:grid;place-items:center;font-style:normal}
 @media (max-width:900px){.show .grid{grid-template-columns:1fr}}
 
 /* genovese */
@@ -218,12 +218,12 @@ section{padding:clamp(4.5rem,10vw,8rem) 0}
 .riga span:last-child{text-align:right}
 .riga.oggi{background:var(--giallo);font-weight:700;border-radius:8px}
 .riga.oggi .g::after{content:" · oggi"}
-.riga .chiuso{color:var(--rosso);font-weight:700}
+.riga .chiuso{color:#b3402a;font-weight:700}
 .stato{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.2rem;font-weight:700}
 .stato i{width:11px;height:11px;border-radius:50%;background:#999}
 .stato.aperto i{background:#2f9a46;box-shadow:0 0 0 5px rgba(47,154,70,.2);animation:blink 1.6s infinite}
 .dove{background:var(--notte);color:var(--crema);border-radius:26px;padding:clamp(1.6rem,4vw,2.6rem)}
-.mappa{height:220px;border-radius:16px;margin-bottom:1.6rem;position:relative;overflow:hidden;background:#3a2620}
+.mappa{height:220px;border-radius:16px;margin-bottom:1.6rem;position:relative;overflow:hidden;background:#26301c}
 .mappa svg{position:absolute;inset:0;width:100%;height:100%}
 .mappa .pin{position:absolute;left:50%;top:46%;transform:translate(-50%,-100%);font-size:2.2rem;animation:bob 2s ease-in-out infinite}
 .mappa span{position:absolute;left:1rem;bottom:1rem;background:var(--giallo);color:var(--inchiostro);padding:.35rem .8rem;border-radius:999px;font-size:.85rem;font-weight:700}
@@ -346,15 +346,15 @@ footer .big em{font-style:normal;color:var(--giallo)}
       <button class="tamb" id="tamb" aria-label="Suona il tamburello">
         <svg viewBox="0 0 200 200" aria-hidden="true">
           <defs>
-            <radialGradient id="pelle" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#fff6e2"/><stop offset="1" stop-color="#ecd3a3"/></radialGradient>
+            <radialGradient id="pelle" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6edd6"/></radialGradient>
           </defs>
-          <circle cx="100" cy="100" r="92" fill="#c8241f"/>
-          <circle cx="100" cy="100" r="92" fill="none" stroke="#24130f" stroke-width="4"/>
-          <circle cx="100" cy="100" r="76" fill="url(#pelle)" stroke="#24130f" stroke-width="3"/>
+          <circle cx="100" cy="100" r="92" fill="#5b7e2d"/>
+          <circle cx="100" cy="100" r="92" fill="none" stroke="#151a10" stroke-width="4"/>
+          <circle cx="100" cy="100" r="76" fill="url(#pelle)" stroke="#151a10" stroke-width="3"/>
           <g id="sonagli"></g>
-          <text x="100" y="96" text-anchor="middle" font-family="Shrikhand,Georgia,serif" font-size="30" fill="#c8241f" transform="rotate(-6 100 100)">Burdé</text>
-          <text x="100" y="122" text-anchor="middle" font-family="Caveat Brush,cursive" font-size="17" fill="#1f4e9c">sunamme!</text>
-          <path d="M60 140 q40 22 80 0" fill="none" stroke="#ffc93c" stroke-width="5" stroke-linecap="round"/>
+          <text x="100" y="96" text-anchor="middle" font-family="Shrikhand,Georgia,serif" font-size="30" fill="#5b7e2d" transform="rotate(-6 100 100)">Burdé</text>
+          <text x="100" y="122" text-anchor="middle" font-family="Caveat Brush,cursive" font-size="17" fill="#3f5a1d">sunamme!</text>
+          <path d="M60 140 q40 22 80 0" fill="none" stroke="#5b7e2d" stroke-width="5" stroke-linecap="round"/>
         </svg>
       </button>
       <div class="mano">Suona 'o tamburiello</div>
@@ -493,7 +493,7 @@ footer .big em{font-style:normal;color:var(--giallo)}
     </div>
     <div class="dove rv d1">
       <div class="mappa" aria-hidden="true">
-        <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice"><g stroke="rgba(251,241,222,.16)" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-20 150 C80 120 160 140 220 100 S360 40 430 60"/><path d="M200 -20 C190 60 210 120 200 240"/><path d="M-20 60 L420 90"/></g><g stroke="rgba(251,241,222,.08)" stroke-width="5" fill="none"><path d="M60 -10 L90 230"/><path d="M320 -10 L300 230"/><path d="M-10 200 L410 170"/></g><path d="M0 220 L0 190 Q100 175 200 195 T400 185 L400 220Z" fill="rgba(31,78,156,.55)"/></svg>
+        <svg viewBox="0 0 400 220" preserveAspectRatio="xMidYMid slice"><g stroke="rgba(251,241,222,.16)" stroke-width="10" fill="none" stroke-linecap="round"><path d="M-20 150 C80 120 160 140 220 100 S360 40 430 60"/><path d="M200 -20 C190 60 210 120 200 240"/><path d="M-20 60 L420 90"/></g><g stroke="rgba(251,241,222,.08)" stroke-width="5" fill="none"><path d="M60 -10 L90 230"/><path d="M320 -10 L300 230"/><path d="M-10 200 L410 170"/></g><path d="M0 220 L0 190 Q100 175 200 195 T400 185 L400 220Z" fill="rgba(91,126,45,.6)"/></svg>
         <div class="pin">📍</div>
         <span>Corso Avezzana 13</span>
       </div>
@@ -605,7 +605,7 @@ footer .big em{font-style:normal;color:var(--giallo)}
   // tamburello: sonagli + suono
   var g=document.getElementById('sonagli'),s='';
   for(var i=0;i<6;i++){var a=i*Math.PI/3+Math.PI/6,x=100+84*Math.cos(a),y=100+84*Math.sin(a);
-    s+='<g><rect x="'+(x-11)+'" y="'+(y-7)+'" width="22" height="14" rx="3" fill="#24130f" transform="rotate('+(a*180/Math.PI+90)+' '+x+' '+y+')"/><circle cx="'+(x-4)+'" cy="'+y+'" r="5.5" fill="#ffc93c" stroke="#8a6a10"/><circle cx="'+(x+4)+'" cy="'+y+'" r="5.5" fill="#ffd968" stroke="#8a6a10"/></g>'}
+    s+='<g><rect x="'+(x-11)+'" y="'+(y-7)+'" width="22" height="14" rx="3" fill="#151a10" transform="rotate('+(a*180/Math.PI+90)+' '+x+' '+y+')"/><circle cx="'+(x-4)+'" cy="'+y+'" r="5.5" fill="#d9dccf" stroke="#7d8270"/><circle cx="'+(x+4)+'" cy="'+y+'" r="5.5" fill="#f1f3ea" stroke="#7d8270"/></g>'}
   g.innerHTML=s;
   var tamb=document.getElementById('tamb'),colpi=0,ctx=null,el=document.getElementById('colpi');
   var FRASI=['Bravo! 🎶','Jamme jà!','Mo sì che è festa','Chiù forte!','Sei pronto per Burdé','Tutti a ballà!'];
